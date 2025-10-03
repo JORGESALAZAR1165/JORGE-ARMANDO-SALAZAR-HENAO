@@ -1,2 +1,3 @@
 # JORGE-ARMANDO-SALAZAR-HENAO
 PERFIL PROFESIONAL
+Contador público, con especializaciones en revisoria fiscal y normas internacionales de información financiera NIIF, actualmente me desempeño como revisor fiscal de las sociedades CASA FERRETERA S.A.S y ALCOTRA COLOMBIA, siendo esta última,  una compañía multinacional, con casa matriz en BELGICA y con presencia en mas de 30 paises, docente de catedra de revisoria fiscal, en la UNIVERSIDAD AUTONOMA LATINOAMERICANA, por espacio de mas de 20 años; mi actividad profesional como revsori fiscal, la he vendo ejerciendo de manera continua, por un espacio de tiempo superior a los 20 años, profesional con alto grado de responsabilidad y sentido humano.
